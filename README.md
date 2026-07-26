@@ -1,4 +1,4 @@
-# 👨‍🏫 Mr. Mohamed Sayed Yossif
+# 👨‍🏫 mr-mohamedsayedyossif
 
 ### Social Studies Teacher | Educational Content Creator | Infographics Designer
 
