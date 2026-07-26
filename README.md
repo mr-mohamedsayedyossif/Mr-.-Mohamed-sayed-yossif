@@ -36,7 +36,7 @@
 
 ## 🛠️ Tools & Technologies
 
-`HTML` `CSS` `JavaScript` `PowerPoint` `Canva` `CapCut`
+`HTML` `PowerPoint` `Canva` `CapCut`
 
 ---
 
