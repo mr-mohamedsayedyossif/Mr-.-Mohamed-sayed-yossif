@@ -1,14 +1,14 @@
 # Hi 👋, I'm Mohamed Sayed Mohamed
 
-## 👨‍🏫 Social Studies Teacher
+### 👨‍🏫 Social Studies Teacher
 
-I create educational content and interactive learning resources.
+I create educational content and interactive learning resources for students and teachers.
 
 ---
 
 ## 📚 About Me
 
-- 📖 Social Studies Teacher
+- 👨‍🏫 Social Studies Teacher
 - 🎨 Educational Content Designer
 - 💻 GitHub Pages Developer
 - 🌍 Passionate about Digital Education
@@ -16,33 +16,33 @@ I create educational content and interactive learning resources.
 
 ---
 
-## 🚀 My Skills
+## 🚀 What I Do
 
-- HTML5
-- CSS3
-- GitHub Pages
-- Canva
-- Microsoft Office
-- Educational Infographics
+- 📖 Create educational materials and lesson resources
+- 🎨 Design infographics and interactive learning content
+- 💻 Build simple educational websites using HTML & CSS
+- 📱 Develop digital business cards and QR-based educational pages
 
 ---
 
 ## 📫 Contact Me
 
-📞 Phone: +20 101 444 3010
-
-💬 WhatsApp:
-https://wa.me/201018152862
-
-✉ Email:
-mr.mohamedsayedyossif.edu@gmail.com
+- 📞 **Call:** +20 101 444 3010
+- 💬 **WhatsApp:** https://wa.me/201018152862
+- ✉️ **Email:** mr.mohamedsayedyossif.edu@gmail.com
 
 ---
 
 ## 🌐 My Digital Card
 
-Coming Soon...
+🔗 *Coming Soon...*
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+
+---
+
+⭐ **Thanks for visiting my GitHub profile!**
