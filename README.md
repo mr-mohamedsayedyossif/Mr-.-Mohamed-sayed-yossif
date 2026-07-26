@@ -1,48 +1,60 @@
-# Hi 👋, I'm Mohamed Sayed Mohamed
+# 👨‍🏫 Mr. Mohamed Sayed Yossif
 
-### 👨‍🏫 Social Studies Teacher
+### Social Studies Teacher | Educational Content Creator | Infographics Designer
 
-I create educational content and interactive learning resources for students and teachers.
+مرحبًا بك في صفحتي على GitHub 👋
 
----
-
-## 📚 About Me
-
-- 👨‍🏫 Social Studies Teacher
-- 🎨 Educational Content Designer
-- 💻 GitHub Pages Developer
-- 🌍 Passionate about Digital Education
-- 🇪🇬 Egypt
+أنا محمد سيد، مدرس دراسات اجتماعية، مهتم بتطوير المحتوى التعليمي الرقمي
+وتصميم وسائل تعليمية تفاعلية تساعد الطلاب على التعلم بطريقة سهلة وممتعة.
 
 ---
 
-## 🚀 What I Do
+## 📚 ماذا أقدم؟
 
-- 📖 Create educational materials and lesson resources
-- 🎨 Design infographics and interactive learning content
-- 💻 Build simple educational websites using HTML & CSS
-- 📱 Develop digital business cards and QR-based educational pages
-
----
-
-## 📫 Contact Me
-
-- 📞 **Call:** +20 101 444 3010
-- 💬 **WhatsApp:** https://wa.me/201018152862
-- ✉️ **Email:** mr.mohamedsayedyossif.edu@gmail.com
+- 🗺️ خرائط تعليمية وجغرافية
+- 📊 Infographics تعليمية
+- 🎨 تصميمات ووسائل تعليمية
+- 💻 مشاريع تعليمية تفاعلية
+- 📝 أوراق عمل واختبارات
+- 🎮 ألعاب تعليمية للطلاب
+- 🎥 محتوى تعليمي رقمي
 
 ---
 
-## 🌐 My Digital Card
+## 🚀 My Projects
 
-🔗 *Coming Soon...*
+### 📖 Educational Projects
+مشروعات تعليمية تفاعلية تساعد الطلاب على فهم دروس الدراسات الاجتماعية بطريقة ممتعة.
+
+### 🗺️ Educational Maps
+خرائط جغرافية وتاريخية مصممة للاستخدام داخل الفصل.
+
+### 🎮 Educational Games
+ألعاب تعليمية تفاعلية لتحويل المراجعة والتعلم إلى تجربة ممتعة.
 
 ---
 
-## 📊 GitHub Stats
+## 🛠️ Tools & Technologies
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+`HTML` `CSS` `JavaScript` `PowerPoint` `Canva` `CapCut`
 
 ---
 
-⭐ **Thanks for visiting my GitHub profile!**
+## 🎯 My Goal
+
+> تحويل المحتوى التعليمي التقليدي إلى محتوى رقمي تفاعلي وبصري يساعد الطلاب
+> على الفهم والتذكر بطريقة أسهل.
+
+---
+
+## 📌 GitHub
+
+يمكنك مشاهدة جميع مشروعاتي التعليمية من خلال قسم **Repositories**.
+
+---
+
+### 📚 Social Studies Teacher
+### 🎨 Educational Content Creator
+### 💡 Always Learning, Always Creating
+
+**© Mohamed Sayed Yossif**
